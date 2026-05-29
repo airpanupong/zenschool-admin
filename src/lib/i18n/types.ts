@@ -1,0 +1,23 @@
+export type Messages = {
+  common: Record<string, string>;
+  auth: Record<string, string>;
+  nav: Record<string, string>;
+  dashboard: Record<string, string>;
+  gradeClass: Record<string, string>;
+  teacher: Record<string, string>;
+  student: Record<string, string>;
+  parent: Record<string, string>;
+  history: Record<string, string>;
+  vehicle: Record<string, string>;
+  zone: Record<string, string>;
+  traffic: Record<string, string>;
+  schoolAdmin: Record<string, string>;
+  schoolSettings: Record<string, string>;
+  user: Record<string, string>;
+  validation: Record<string, string>;
+  toast: Record<string, string>;
+  pagination: Record<string, string>;
+  multiSelect: Record<string, string>;
+  linkedNames: Record<string, string>;
+  status: Record<string, string>;
+};
